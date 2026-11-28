@@ -1,0 +1,4 @@
+pyTelegramBotAPI
+openai
+python-dotenv
+httpx==0.27.2
